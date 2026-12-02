@@ -1,0 +1,29 @@
+{
+  "name": "web3-legal-redflag-checker",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to scan Web3 dApp Terms, Token pitches, KOL briefs, and DAO grants for 12 legal & compliance red flags before launch.",
+  "type": "module",
+  "bin": {
+    "web3-legal-check": "./check-web3-legal.mjs"
+  },
+  "scripts": {
+    "test": "node test-checker.mjs",
+    "check": "node check-web3-legal.mjs"
+  },
+  "keywords": [
+    "web3",
+    "solana",
+    "compliance",
+    "legal",
+    "howey",
+    "ofac",
+    "mica",
+    "tokenomics",
+    "dapp",
+    "cli"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
